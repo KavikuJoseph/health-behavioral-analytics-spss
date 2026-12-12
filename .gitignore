@@ -18,3 +18,5 @@ Desktop.ini
 
 # Editor settings
 .vscode/
+# Approved research dataset
+!**/logistic_predictions.csv
