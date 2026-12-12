@@ -1,0 +1,20 @@
+# Private health data
+private/
+raw_data/
+*.sav
+*.zsav
+*.spv
+*.csv
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor settings
+.vscode/
