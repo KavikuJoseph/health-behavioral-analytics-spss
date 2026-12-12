@@ -27,6 +27,53 @@ The study investigates the relationship between sleep duration, screen time, phy
 
 ## Dataset Overview
 
+## Data Source and Provenance
+
+The primary dataset used for this SPSS analysis is
+`logistic_predictions.csv`, generated during the
+Python Health and Behavioral Analytics project.
+
+The original behavioral records were collected using
+the Vitals Log Health Track application, cleaned and
+processed in Python, and subsequently imported into
+IBM SPSS Statistics for further statistical analysis.
+
+### Dataset Specifications
+
+| Attribute | Details |
+|---|---|
+| Source file | logistic_predictions.csv |
+| File format | CSV |
+| Observations | 53 |
+| Input variables | 8 |
+| Missing values | 0 |
+| Collection period | October-November 2026 |
+| Source environment | Python |
+| Analysis environment | IBM SPSS Statistics |
+| SPSS dataset | health_analysis.sav |
+
+### Data Processing Workflow
+
+1. Data collection using Vitals Log Health Track.
+2. Raw data export in CSV format.
+3. Data cleaning and preprocessing using Python.
+4. Logistic regression and probability estimation.
+5. Export of logistic_predictions.csv.
+6. Importation into IBM SPSS Statistics.
+7. Comprehensive 15-stage statistical analysis.
+8. Model evaluation and chronological validation.
+
+### Related Projects
+
+- [Python Analytics Project](https://github.com/KavikuJoseph/health-behavioral-analytics-python)
+- [Health Track Application](https://github.com/KavikuJoseph/health-track-app)
+- [Professional Portfolio](https://kavikujoseph.github.io/)
+
+The SPSS project extends the Python analysis through
+additional statistical diagnostics, probability
+calibration, classification threshold optimization,
+and chronological holdout validation.
+
 - Total observations: 53
 - Observation period: October–November 2026
 - Missing values in analyzed variables: 0
